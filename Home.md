@@ -1,0 +1,3 @@
+**Welcome to the conFLOW wiki!**
+
+Make a standard SAP workflow productive in one day instead of ten days: with conFLOW, complex workflows can be mapped without SAP workflow know-how using simple ABAP-based customizing. Any number of workflows can be defined. These workflow definitions determine the flow of a workflow. The integration of conMOBILE V1.3 and SAP Fiori enables the mobile representation of each workflow step.
